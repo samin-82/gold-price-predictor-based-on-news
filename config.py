@@ -1,0 +1,13 @@
+
+NARA_API_KEY = "sk-nry-JNPeFbDj_t0tRiUGsUFpmgZUIgNhZOzRee6b5B-icjg"
+NARA_BASE_URL = "https://router.bynara.id/v1"
+NARA_MODEL = "agnes-2.0-flash"
+
+GOLD_TICKER = "GC=F"
+SILVER_TICKER = "SI=F"
+USD_IRR_TICKER = "USDIRR=X"
+
+LOOKBACK_DAYS = 730
+PREDICTION_HORIZON = 1
+TEST_SIZE = 0.2
+RANDOM_STATE = 42
